@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Moved</title>
+<script>
+// These pages moved to /shop/. Send the browser to the same page, keeping the machine or drawer in the link (?m= / ?d=).
+(function(){ var p=location.pathname.split("/"); p[1]="shop"; location.replace(location.origin+p.join("/")+location.search+location.hash); })();
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;text-align:center;margin-top:60px">
+<p>This page has moved.</p>
+<p><a id="go" href="/shop/">Continue</a></p>
+<script>(function(){ var p=location.pathname.split("/"); p[1]="shop"; document.getElementById("go").href=p.join("/")+location.search+location.hash; })();</script>
+</body>
+</html>
